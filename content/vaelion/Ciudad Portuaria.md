@@ -7,7 +7,9 @@ tags: [vaelion, lugares]
 > **Nivel:** basal de [[Vaelion]] (3–25 m sobre el lago)
 > **Carácter:** comercio, puerto y alojamiento económico
 
-La principal entrada de personas y mercancías a la capital. Aquí están casi todos los muelles, las dos puertas fortificadas de los puentes y la vida comercial más intensa.
+La principal entrada de mercancías a la capital y el nivel más densamente poblado: un laberinto de callejas, almacenes y viviendas apiñadas entre el lago y la muralla de la Ciudad Mayor. Ocupa la franja costera del oeste, el sur y el este; en el sureste está el **puerto mayor**, una bahía protegida por dos rompeolas y un faro.
+
+Los puentes pasan por encima del barrio y entran directamente a la Ciudad Mayor. Rampas bajan de ellos al Patio de los Carreteros (oeste) y a la Aduana de los Dos Umbrales (este).
 
 ## Lugares destacados
 

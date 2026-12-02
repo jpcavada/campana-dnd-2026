@@ -8,7 +8,9 @@ tags: [vaelion, lugares]
 > **Nivel:** intermedio de [[Vaelion]] (40–85 m sobre el lago)
 > **Carácter:** residencial, cívico y comercial
 
-El nivel más extenso y poblado de la capital. Aquí están las instituciones públicas y gran parte de la actividad de los [[Juegos Heroicos]].
+El nivel más extenso de la capital. Aquí están las instituciones públicas y gran parte de la actividad de los [[Juegos Heroicos]]. Sus barrios equilibran manzanas regulares, bulevares arbolados y zonas verdes.
+
+Los dos puentes llegan directamente a este nivel, a puertas fortificadas de su muralla: la **Puerta Oeste** y la **Puerta Este**. Al noroeste, el nivel termina en riscos sobre el lago, sin acceso al agua.
 
 ## Lugares destacados
 
@@ -24,5 +26,15 @@ El nivel más extenso y poblado de la capital. Aquí están las instituciones p�
 | **Termas de las Siete Fuentes** | Baños públicos, jardines, gimnasios y lugares de encuentro. |
 | **Casa de los Clanes** | Recepción, alojamiento, servicios y entrenamiento para los **Clanes**, los equipos que compiten en los Juegos Heroicos. |
 | **Gran Biblioteca de los Anales** | Biblioteca y archivo de crónicas, mapas y tratados, incluidos relatos de la fundación y la unificación. |
+
+## Parques y lagunas
+
+| Lugar | Descripción |
+|---|---|
+| **Parque de la Laguna** | Parque central con una laguna alimentada por el Acueducto Occidental, entre el Mercado y La Gran Arena. |
+| **Jardines del Talud** | Franja de jardines en el escarpe al pie de la muralla del Distrito Divino. |
+| **Campos de los Clanes** | Campos de entrenamiento junto a la Casa de los Clanes. |
+| **Parque Oriental** | Parque con estanque en los barrios del este. |
+| **Bosque del Risco** | Arboleda sobre los riscos del noroeste. |
 
 Más abajo: [[Ciudad Portuaria]] · Más arriba: [[Distrito Divino]].

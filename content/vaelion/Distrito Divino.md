@@ -8,7 +8,7 @@ tags: [vaelion, lugares, religion]
 > **Nivel:** superior de [[Vaelion]] (105–145 m; el palacio llega a 180 m)
 > **Carácter:** religioso, político y ceremonial
 
-La zona de mayor peso religioso y político de la capital. Aquí están los templos de las siete divinidades activas del [[Panteón]], y desde aquí se accede al Palacio Imperial. Los nombres de los templos no indican jerarquía entre los cultos.
+La zona de mayor peso religioso y político de la capital, dominada por los templos y los palacios de la clase más alta, con sus patios y jardines. Una avenida ceremonial con giros amplios sube desde la Ciudad Mayor, pasa por el Pórtico de las Coronas y el Gran Templo del Sol Justo y llega al Palacio Imperial. Aquí están los templos de las siete divinidades activas del [[Panteón]], y desde aquí se accede al Palacio Imperial. Los nombres de los templos no indican jerarquía entre los cultos.
 
 ## Lugares destacados
 
